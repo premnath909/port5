@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+           <nav>
+              <img src="1760512250876.jpg " class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href='#about'>About</a></li>
+                <li><a href='#services'>Services</a></li>
+                <li><a href='#portfolio'>Portfolio</a></li>
+                <li><a href='#contact'>Contact</a></li>
+                <i class='bx bx-x' onclick="closemenu()"></i>
+            </ul>
+             <i class='bx bx-menu' onclick="openmenu()" ></i>
+           </nav>
+           <div class="header-text">
+            <p></p>
+            <h4>Hi,I'm <span>Premnath</span> <br> from india </h4>
+            <h2>And.I'm a <span class="text"></span></h2>
+           </div>
+        </div>
+
+    </div>
+    <!-------------------------------------About--------------------------------------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="profile2.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">
+                        About <span>Me</span>
+                    </h1>
+                    <p class="prem"> PASSION TO PROFESSION. To secure a challenging position in the field of software and web development where I
+                           can apply my knowledge of Java, React.js and full-stack technologies. I aim to contribute to innovative projects,
+                            enhance user experiences, and grow as a proficient developer through continuous learning and teamwork.</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('intenships')">Intenships</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Design web/App inrerfaces</li>
+                        <li><span>Web Development</span><br>Web app Development</li>
+                        <li><span>App Development</span><br>Building Android/ios apps</li>
+                    </ul>
+                </div>
+                 <div class="tab-contents"id='intenships'>
+                    <ul>
+                        <li><span>Python Engineer</span><br>Main flow Services and technologies Pvt.Ltd</li>
+                        <li><span>Artificial Intelligence Intern</span><br>Edunet Foundation</li>
+                        
+                    </ul>
+                </div>
+                 <div class="tab-contents"id='education'>
+                    <ul>
+                        <li><span>2021-2025</span><br>B.Tech from kalasalingam university</li>
+                        <li><span>2019-2021</span><br>12th from swami vivekandha junior college</li>
+                        <li><span>2018-2019</span><br>10th from Z.P.H.School</li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!------------------------------------------services------------------------------------------------------------>
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My<span>Services</span> </h1>
+                <div class="services-list">
+                    <div>
+                        <i class="fas fa-code"></i>
+                        <h2>Analog Clock </h2>
+                        <p>I created a simple analog clock that updates in real time ⏰
+It was a fun mini project to practice CSS positioning, JavaScript time functions, and transform rotations.</p>
+                        <a href="https:premnath909.github.io/clock-1/">Learn more</a>
+                    </div>
+                    <div>
+                        <h2>Portfolio</h2>
+                        <p>I'am a frontend developer who loves creating simple,  responsive, and user-friendly portfolio website</p>
+                        <a href="https:premnath909.github.io/p/#">Learn more</a>
+                    </div>
+                   
+
+                </div>
+            
+        </div>
+    </div>
+    <!------------------------------------portfolio----------------------------------------------------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My<span>Work</span> </h1>
+            <div class="work-list">
+                
+                <div class="work">
+                    <img src="images (1).jpeg" alt="">
+                    <div class="layer">
+                        <h3>online voting system</h3>
+                    <p>1. It uses a live camera to automatically detect and recognize faces for marking attendance.
+ 2. The system is contactless, fast, and reduces manual errors or proxy attendance.
+ 3. AI models compare live face data with a pre-stored database for identification.
+ 4. Recognized faces are logged with timestamps into a secure backend database.
+ 5. Data privacy and encryption are essential to protect sensitive biometric information.</p>
+                    <a href=""><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="project2.jpeg" alt="">
+                     <div class="layer"><h3>face recagnization</h3>
+                    <p> 1. An Online Voting System allows users to cast their votes electronically via the internet.
+ 2. It ensures fast, secure, and remote participation in elections or decision-making processes.
+ 3. Voter authentication is done using login credentials, OTP, or biometric verification.
+ 4. The system automatically counts and stores votes in a secure database.
+ 5. Encryption and data security are crucial to prevent fraud and ensure vote integrity.</p>
+                    <a href=""><i class='bx bx-link-external'></i></a></div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+<!-----------------------------------contact--------------------------------------------------------------->
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+           
+            <div class="contact-left">
+                   
+                        <h3 class="sub-title">Contact <span>Me</span></h3>
+                        <P><i class='bx bx-paper-plane'></i>balaganivenkatapremnath@gmail.com</P>
+                        
+                        <div class="social-icons">
+                             <a href="https://wa.me/+919014979096"><i class='bx bxl-whatsapp'></i></a>
+                             <a href="https://www.instagram.com/balaganipremnath?igsh=NjZldTBxd25neDF4"><i class='bx bxl-instagram'></i></a>
+                             <a href="https://github.com/premnath909"><i class='bx bxl-git'></i></a>
+                             <a href="https://www.linkedin.com/in/balagani-venkata-premnath"><i class='bx bxl-linkedin'></i></a>
+                        </div>
+                        <a href="PremnathBalagani[1].pdf"  download class="btn btn2" class="btn btn2">Download CV</a>
+                    
+             </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="your email" required>
+                    <input type="phone" name="Phone" placeholder="phone number" required>
+                    
+                    <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">  Submit           </button>
+                </form>
+                     <span id="msg">Message Please</span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+       
+        <p>Copyright© Premnath. Made with by Premnath Services</p>
+
+    </div>
+     <a href="#" class="top"><i class='bx bx-up-arrow-alt'></i></a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove('active-link');
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove('active-tab');
+        }
+        event.currentTarget.classList.add('active-link');
+        document.getElementById(tabname).classList.add('active-tab');
+    }
+    
+ </script> 
+ <script>
+    var sidemeu =document.getElementById("sidemenu");
+    function openmenu(){
+        sidemeu.style.right = "0";
+    }
+    function closemenu(){
+        sidemeu.style.right = "-200px";
+    }
+ </script>  
+ <script>
+  const scriptURL = "https://script.google.com/macros/s/AKfycbwb56_PC-A9lH4jUekkzcjIBfgYww9U0drrKG0c3vdISlXbq3DiCKs6HjSJe18G00zBRQ/exec"
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML= ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+<script>
+  var typed = new Typed(".text", {
+    strings: [" Full stack web Developer", "UI/UX Designer", "Freelancer"],
+    typeSpeed: 100,
+    backSpeed: 100,
+    loop: true
+  });
+</script>
+
+
+</body>
+</html>
